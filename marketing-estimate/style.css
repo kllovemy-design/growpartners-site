@@ -125,3 +125,18 @@
   #samples .ba-row .arrow{transform:rotate(90deg)}
   #samples .conti-row{grid-template-columns:64px minmax(0,1fr)}
 }
+
+/* 좁은 화면: 표를 한 줄씩 쌓고 본문 글자를 한 단계 키운다 */
+@media(max-width:520px){
+  #samples .tbl,#samples .tbl tbody,#samples .tbl tr,#samples .tbl td{display:block}
+  #samples .tbl thead{display:none}
+  #samples .tbl td{width:auto!important;padding:0;border:0;font-size:12px}
+  #samples .tbl tr{padding:7px 0;border-bottom:1px dashed #EBE5D3}
+  #samples .tbl tr:last-child{padding-bottom:0;border-bottom:0}
+  #samples .tbl td.cat{margin-bottom:2px;font-size:11.5px}
+  #samples .tbl td.why{margin-top:2px;color:#6A7168}
+  #samples .step p,#samples .cta-list li,#samples .bullets li,#samples .photo-list li,#samples .ba-row p,#samples .caption-box p,#samples .kw li,#samples .news strong,#samples .chip{font-size:12px}
+  #samples .conti-row .shot,#samples .conti-row .cap{font-size:11.8px}
+  #samples .conti-row .tip{font-size:11px}
+  #samples .title-row .why,#samples .news span,#samples .meta{font-size:11.5px}
+}
