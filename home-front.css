@@ -1,0 +1,94 @@
+/* Public homepage only; shared layouts and admin are unchanged. */
+.corporate-home .header{border-color:#dce6de}
+.corporate-home .top{min-height:80px}
+.corporate-home .top>.btn{padding-inline:17px;border-radius:5px}
+.market-hero{position:relative;color:#fff;background:radial-gradient(ellipse at 90% 10%,#1e503c 0%,transparent 55%),#0c211c;overflow:hidden}
+.market-stage{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,.86fr);align-items:center;gap:clamp(24px,6vw,94px);min-height:clamp(490px,43vw,620px);padding-block:clamp(52px,7.6vw,100px)}
+.market-label{color:#c4e7c4;letter-spacing:.11em;font-weight:800;font-size:.86rem;margin-bottom:1.35rem;line-height:1.5}
+.market-copy h1{font-size:clamp(2.65rem,5.05vw,5.1rem);font-weight:880;line-height:1.13;letter-spacing:-.065em}
+.market-copy h1 em{color:#d0f79d;font-style:normal}
+.market-lead{font-size:clamp(1rem,1.42vw,1.14rem);color:#e2ede6;max-width:43ch;margin:1.35rem 0 1.6rem;line-height:1.7}
+.market-actions{gap:12px 20px}
+.market-actions .btn{background:#d0f79d;color:#13271c;border-radius:5px;min-height:52px}
+.market-actions .btn:hover{background:#e1ffbc}
+.market-textlink{color:#eff7ed;text-decoration:underline;text-underline-offset:5px;padding-block:10px;font-weight:760}
+.market-hero :focus-visible{outline-color:#ddf8be}
+.route-panel{border:1px solid #739182;border-radius:15px;background:#133126da;padding:clamp(17px,2.6vw,31px);box-shadow:0 20px 50px #07171255}
+.route-head{display:flex;align-items:center;justify-content:space-between;gap:11px;padding-bottom:14px;border-bottom:1px solid #75928185}
+.route-head h2{font-size:1.3rem;letter-spacing:-.035em}
+.route-head>span{font-size:.85rem;color:#d9ecd9;white-space:nowrap}
+.route-list{list-style:none;padding:10px 0 0}
+.route-list li{position:relative;padding:11px 10px 11px 35px}
+.route-list li:not(:last-child)::after{content:"";position:absolute;top:25px;bottom:-17px;left:16px;border-left:1px solid #81a190}
+.route-dot{position:absolute;left:11px;top:18px;width:11px;height:11px;border:2px solid #9ec9ac;border-radius:100%;z-index:1;background:#184030}
+.route-list strong{font-size:1.02rem}.route-list p{color:#dbe6df;font-size:.9rem;line-height:1.47;margin-top:2px}
+.route-focus{background:#d0f79d;color:#152d20;border-radius:8px;margin-top:4px}
+.route-focus .route-dot{border-color:#214a35;background:#214a35}.route-focus p{color:#2c4a38}
+.market-strip{border-block:1px solid #e0ebe2;background:#f3f7f3;color:#233d30}
+.market-strip .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+.market-strip span{text-align:center;padding:17px 5px;font-weight:790;font-size:.98rem}
+.market-strip span+span{border-left:1px solid #d8e5dd}
+.market-diagnosis .values article{border-radius:5px;background:#f7faf7;border-top:2px solid #448166}
+.corporate-home #marketing{background:#123b30;color:#fff;border-color:#194937}
+.corporate-home #marketing p{color:#e4f0e7}
+.corporate-home #marketing .btn{background:#d0f79d;color:#13271c}
+.corporate-home #marketing .btn:hover{background:#e1ffbc}
+.corporate-home #platform{background:#fff;color:var(--ink);border-color:var(--line)}
+.corporate-home #platform p{color:var(--tone)}
+@media(max-width:900px){.corporate-home .top{min-height:76px}.market-stage{gap:22px}}
+@media(max-width:680px){
+.corporate-home .top>.btn{padding-inline:9px}
+.market-stage{grid-template-columns:minmax(0,1fr);padding-block:44px 30px;gap:28px}
+.market-copy h1{font-size:clamp(2.28rem,9vw,3.62rem)}
+.market-label{font-size:.79rem;letter-spacing:.085em;margin-bottom:.95rem}
+.market-lead{margin:1.05rem 0 1.15rem}
+.market-actions{gap:4px 15px}
+.market-actions .btn{width:100%}
+.market-strip .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}
+.market-strip span{padding-block:9px;font-size:.88rem}
+.market-strip span:nth-child(3){border-left:0}
+.market-strip span:nth-child(n+3){border-top:1px solid #d8e5dd}
+}
+
+.market-actions{flex-direction:column;align-items:flex-start;gap:4px}
+.market-actions .btn{padding-inline:24px}
+.market-estimate{background:#133126;color:#fff}
+.market-estimate .label{color:#c4e7c4}
+.market-estimate .intro,.market-estimate-note{color:#e2ede6}
+.market-presets{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,2vw,24px);margin-top:24px}
+.market-preset{display:flex;flex-direction:column;align-items:flex-start;gap:10px;padding:clamp(16px,2.2vw,28px);border:1px solid #739182;border-radius:12px;background:#1c4335}
+.market-preset p{color:#e2ede6}
+.market-preset .market-price{color:#d0f79d;font-size:clamp(1.5rem,2.5vw,2.15rem);font-weight:850;line-height:1.2;font-variant-numeric:tabular-nums}
+.market-preset .btn{margin-top:auto;min-height:44px;background:transparent;border-color:#a3c9a8}
+.market-preset .btn:hover{background:#285344}
+.market-estimate-note{margin:15px 0 18px;font-size:.875rem}
+.market-estimate-direct{min-height:52px;padding-inline:28px;background:#d0f79d;color:#13271c}
+.market-estimate-direct:hover{background:#e1ffbc}
+.market-estimate :focus-visible{outline-color:#ddf8be}
+
+@media(max-width:680px){
+.market-presets{grid-template-columns:1fr}
+}
+
+.market-lead-mobile{display:none}
+
+@media(min-width:681px){
+.market-actions .btn{min-height:56px;font-size:1.0625rem}
+}
+
+@media(max-width:640px){
+.corporate-home .top{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 8px;padding-block:6px 3px}
+.corporate-home .top>.btn{grid-column:2;grid-row:1;justify-self:end}
+.corporate-home .top nav{grid-column:1/-1;justify-content:space-between;gap:0 6px;font-size:clamp(.71rem,3.2vw,.83rem)}
+.market-stage{min-height:0;padding-block:18px 12px}
+.market-label{margin-bottom:6px;font-size:.72rem}
+.market-copy h1{font-size:clamp(1.8rem,7.5vw,2.75rem);line-height:1.12}
+.market-lead{display:none}
+.market-lead-mobile{display:block;margin:8px 0 12px;font-size:.9rem;line-height:1.45}
+.market-textlink{padding-block:6px;font-size:.875rem}
+.route-panel{display:none}
+.market-strip span{padding-block:4px;font-size:.79rem}
+.market-estimate{padding-block:20px 38px}
+.market-estimate h2{font-size:clamp(1.5rem,6vw,2rem)}
+.market-estimate-direct{width:100%}
+}
