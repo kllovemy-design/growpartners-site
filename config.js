@@ -1,2 +1,2 @@
-// 소비자용 공식 카카오 채널이 준비되면 https://pf.kakao.com/ 주소를 입력합니다.
-window.GROW_PARTNERS_KAKAO_URL = "";
+// 그로우파트너스 공식 카카오톡 채널(검색용 ID: grow100)
+window.GROW_PARTNERS_KAKAO_URL = "https://pf.kakao.com/_txgNvX";

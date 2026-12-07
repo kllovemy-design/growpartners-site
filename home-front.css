@@ -70,6 +70,27 @@
 .market-presets{grid-template-columns:1fr}
 }
 
+/* 문의 영역 — 전화·카카오톡·이메일 바로 연결 */
+.contact-facts{display:grid;gap:8px;margin:20px 0 0}
+.contact-facts p{display:grid;gap:2px;padding:10px 12px;border:1px solid #6d9180;border-radius:8px}
+.contact-facts strong{font-size:.95rem}
+.contact-facts span{color:#d7e9df;font-size:.85rem;line-height:1.45}
+.contact-cards{display:grid;gap:10px;padding:clamp(17px,3.2vw,27px);border:1px solid #6d9180;border-radius:14px;background:#143530}
+.contact-cards-title{margin-bottom:2px;color:#b7e3bf;font-size:.79rem;font-weight:900;letter-spacing:.11em}
+.contact-card{display:grid;gap:3px;padding:15px 17px;border:1px solid transparent;border-radius:10px;background:#fff;color:var(--ink);transition:transform .15s ease,box-shadow .15s ease}
+.contact-card:hover{transform:translateY(-1px);box-shadow:0 8px 22px #0016101f}
+.contact-card-kind{color:#1d634b;font-size:.78rem;font-weight:900;letter-spacing:.07em}
+.contact-card strong{font-size:clamp(1.12rem,2.1vw,1.42rem);font-weight:880;letter-spacing:-.035em;line-height:1.25;overflow-wrap:anywhere}
+.contact-card-note{color:#435650;font-size:.83rem;line-height:1.45}
+.contact-card.phone{background:#d0f79d;border-color:#b7e07f}
+.contact-card.phone .contact-card-kind{color:#1b4a2b}
+.contact-card.phone .contact-card-note{color:#2d4f37}
+.contact-card.kakao{border-color:#e6d24a}
+.contact-card.mail{background:#eef6f0}
+.contact-cards-foot{margin-top:4px;color:#cfe3d6;font-size:.83rem;line-height:1.5}
+.contact-cards-foot a{color:#d0f79d;text-decoration:underline;text-underline-offset:3px}
+.contact :focus-visible{outline-color:#ddf8be}
+
 .market-lead-mobile{display:none}
 
 @media(min-width:681px){

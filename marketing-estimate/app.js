@@ -1,8 +1,8 @@
 import {DEFAULT,SERVICES,REGIONS,INDUSTRIES,sanitize,calculate,money,isShortFirst,presetFor,SHORT_STEPS} from './price.js';
 import {FAQ,NOTICE} from './knowledge.js';
-const FORM_ENDPOINT = "/api/inquiry";
+const FORM_ENDPOINT = "";
 const CITY_KEY='gp-marketing-municipality';
-const MAIL_TO = "woobin0406@naver.com";
+const MAIL_TO = "kllovemy@naver.com";
 const $=s=>document.querySelector(s),form=$('#input'),lead=$('#lead');
 const safe=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const pick=(name,label,values)=>'<label>'+label+'<select name="'+name+'">'+values.map(([v,t])=>'<option value="'+safe(v)+'">'+safe(t)+'</option>').join('')+'</select></label>';
@@ -127,7 +127,7 @@ function fallbackCopy(s){
 $('#copy').onclick=async()=>{try{await copyText(shortSummary());$('#copy-status').textContent='견적 요약을 복사했어요.';}catch{$('#copy-status').textContent='복사 권한을 확인해 주세요.';}};
 byName(lead,'contact').addEventListener('input',e=>{const n=e.target.value.replace(/[^0-9]/g,'').slice(0,11);e.target.value=n.length<=3?n:n.length<=7?n.slice(0,3)+'-'+n.slice(3):n.slice(0,3)+'-'+n.slice(3,n.length-4)+'-'+n.slice(-4);});
 function ops(){
- $('#ops').textContent='등록된 신청 엔드포인트: '+(FORM_ENDPOINT?'설정':'미설정')+(FORM_ENDPOINT&&!online?' · 연결 상태 확인 필요':'')+' / 현재 화면 전송 성공 '+counts.ok+'회 · 실패 '+counts.fail+'회';
+ $('#ops').textContent=(FORM_ENDPOINT?'등록된 신청 엔드포인트: 설정':'신청 방식: 이메일(mailto) 전송')+(FORM_ENDPOINT&&!online?' · 연결 상태 확인 필요':'')+' / 현재 화면 전송 성공 '+counts.ok+'회 · 실패 '+counts.fail+'회';
 }
 function status(s,err=false){const t=$('#lead-status');t.textContent=s;t.classList.toggle('error',err);t.focus({preventScroll:true});}
 lead.addEventListener('submit',async e=>{
@@ -157,4 +157,5 @@ lead.addEventListener('submit',async e=>{
 });
 try{byName(form,'city').value=sessionStorage.getItem(CITY_KEY)||'';}catch{}
 apply();render();ops();
+if(!FORM_ENDPOINT)lead.querySelector('.send').textContent='이메일로 상담 신청하기';
 if(FORM_ENDPOINT)fetch('/api/inquiry/status').then(r=>r.json()).then(x=>{online=x.ready===true;ops();}).catch(()=>{});
