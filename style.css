@@ -118,3 +118,7 @@ h2{font-size:clamp(2.7rem,6.1vw,6rem);line-height:1.04;letter-spacing:-.085em;fo
 @media(prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
 }
+
+.diag-text{max-width:620px;margin:0 0 26px;line-height:1.7}
+.hero-sub{margin-left:18px;color:#fff}
+@media (max-width:640px){.hero-sub{display:block;margin:14px 0 0}}
