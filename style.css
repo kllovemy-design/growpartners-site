@@ -89,7 +89,7 @@ h2{font-size:clamp(2.7rem,6.1vw,6rem);line-height:1.04;letter-spacing:-.085em;fo
   .mast{height:64px;gap:12px}
   .mast nav{display:none}
   .brand{font-size:1rem}
-  .brand img{width:32px;height:32px;margin-right:5px}
+  .brand img{width:34px;height:34px;margin-right:5px}
   .nav-link{font-size:.875rem}
   .hero-shell{min-height:0}
   .hero-image{object-position:61% 50%}
