@@ -76,7 +76,27 @@
 <section class="contact shell" id="contact">
   <p class="micro editorial-label" id="diagnosis"><span></span> 5분 진단</p>
   <h2>어디서 막혔는지<br>5분이면 확인합니다.</h2>
-  <p class="diag-text">돈·계약 없이, 내 가게가 검색·플레이스·문의 중 어디서 손님을 놓치는지 먼저 짚어 드립니다.<br>카카오톡이나 전화로 <strong>“5분 진단”</strong>이라고 남겨 주세요. 결과만 듣고 그만두셔도 됩니다.</p>
+  <p class="diag-text">돈·계약 없이, 내 가게가 검색·플레이스·문의 중 어디서 손님을 놓치는지 먼저 짚어 드립니다.<br>아래에 남겨 주시면 영업일 기준 하루 안에 연락드립니다. 결과만 듣고 그만두셔도 됩니다.</p>
+
+  <form class="diag-form" action="https://formsubmit.co/kllovemy@naver.com" method="POST">
+    <input type="hidden" name="_subject" value="[그로우파트너스] 홈페이지 5분 진단 신청">
+    <input type="hidden" name="_template" value="table">
+    <input type="hidden" name="_captcha" value="false">
+    <input type="hidden" name="_next" value="https://growpartnersai.co.kr/thanks.html">
+    <input type="hidden" name="_honey" value="">
+    <div class="diag-grid">
+      <label><span>이름</span><input type="text" name="이름" required autocomplete="name" placeholder="홍길동"></label>
+      <label><span>연락처</span><input type="tel" name="연락처" required autocomplete="tel" inputmode="tel" placeholder="010-0000-0000"></label>
+      <label><span>이메일 <em>(선택)</em></span><input type="email" name="email" autocomplete="email" placeholder="name@example.com"></label>
+      <label><span>매장 이름·업종</span><input type="text" name="매장" placeholder="예: 동삭동 OO미용실"></label>
+      <label><span>지역</span><input type="text" name="지역" placeholder="예: 평택시 동삭동"></label>
+    </div>
+    <label class="diag-wide"><span>어디서 막히고 있나요?</span><textarea name="문의내용" rows="4" placeholder="예: 검색은 되는데 전화 문의가 없어요 / 블로그는 있는데 최신 글이 없어요"></textarea></label>
+    <label class="diag-agree"><input type="checkbox" name="개인정보동의" value="동의함" required><span>개인정보 수집·이용에 동의합니다. (이름·연락처·문의 내용 / 목적: 상담 회신 / 6개월 보관 후 파기)</span></label>
+    <button class="button solid" type="submit">5분 진단 신청 보내기</button>
+  </form>
+
+  <p class="diag-alt">바로 연락이 급하시면</p>
   <div class="contact-actions">
     <a class="button solid" href="tel:01056894098">전화 상담 010-5689-4098</a>
     <a class="button solid" href="https://pf.kakao.com/_jxcexmX/chat" target="_blank" rel="noopener noreferrer">카카오톡으로 5분 진단 신청</a>

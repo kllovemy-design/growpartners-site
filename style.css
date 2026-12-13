@@ -122,3 +122,19 @@ h2{font-size:clamp(2.7rem,6.1vw,6rem);line-height:1.04;letter-spacing:-.085em;fo
 .diag-text{max-width:620px;margin:0 0 26px;line-height:1.7}
 .hero-sub{margin-left:18px;color:#fff}
 @media (max-width:640px){.hero-sub{display:block;margin:14px 0 0}}
+
+/* 5분 진단 신청 폼 */
+.diag-form{max-width:720px;margin:0 0 30px;display:grid;gap:16px}
+.diag-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px 18px}
+.diag-form label{display:grid;gap:7px;font-size:.875rem;font-weight:700}
+.diag-form label>span em{font-style:normal;font-weight:500;color:var(--soft)}
+.diag-form input[type=text],.diag-form input[type=tel],.diag-form input[type=email],.diag-form textarea{
+  font:inherit;font-size:1rem;font-weight:500;color:var(--ink);background:#fff;
+  border:1px solid var(--border);border-radius:2px;padding:13px 14px;min-height:50px;width:100%}
+.diag-form textarea{min-height:112px;resize:vertical;line-height:1.6}
+.diag-form input:focus,.diag-form textarea:focus{outline:2px solid var(--deep);outline-offset:-1px;border-color:var(--deep)}
+.diag-agree{display:flex!important;align-items:flex-start;gap:9px;font-weight:500!important;font-size:.8125rem!important;color:var(--soft);line-height:1.55}
+.diag-agree input{margin-top:3px;width:18px;height:18px;flex:none;accent-color:var(--deep)}
+.diag-form .button{border:0;cursor:pointer;width:100%;max-width:300px}
+.diag-alt{margin:34px 0 12px;font-size:.875rem;font-weight:700;color:var(--soft)}
+@media(max-width:640px){.diag-grid{grid-template-columns:1fr}.diag-form .button{max-width:none}}
