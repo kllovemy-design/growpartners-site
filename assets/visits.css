@@ -1,0 +1,5 @@
+.visit-counter{display:flex;align-items:center;justify-content:center;gap:22px;flex-wrap:wrap;padding:18px 20px;margin:20px auto 0;border-top:1px solid #d9dfd9;color:#52635b;font-size:11px;letter-spacing:1.2px;line-height:1.6}
+.visit-counter .visit-stat{display:inline-flex;align-items:baseline;gap:10px}
+.visit-counter .visit-value{font-size:18px;font-weight:700;color:#101813;font-variant-numeric:tabular-nums;letter-spacing:0}
+.visit-counter .visit-note{width:100%;text-align:center;font-size:10px;letter-spacing:0;color:#78837d;margin-top:-14px}
+@media(max-width:640px){.visit-counter{gap:16px;padding:15px 10px}.visit-counter .visit-value{font-size:17px}}
