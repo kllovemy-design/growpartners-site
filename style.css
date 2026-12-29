@@ -19,9 +19,9 @@ img{max-width:100%}
 
 /* header */
 .mast{height:76px;display:flex;align-items:center;gap:22px;justify-content:space-between}
-.brand{display:inline-flex;align-items:center;font-weight:860;letter-spacing:-.055em;gap:4px;font-size:1.2rem}
-.brand img{display:block;object-fit:contain;margin-right:8px}
-.brand span{font-weight:515}
+.brand{display:inline-flex;align-items:center;gap:7px}
+.brand img{display:block;height:32px;width:auto}
+.brand span{font-weight:620;font-size:1.22rem;letter-spacing:.01em}
 .mast nav{display:flex;align-items:center;gap:36px;font-size:.95rem;font-weight:680}
 .nav-link{border-bottom:1px solid var(--ink);font-size:.95rem;display:inline-flex;align-items:center;min-height:44px;font-weight:760}
 
@@ -88,8 +88,9 @@ h2{font-size:clamp(2.7rem,6.1vw,6rem);line-height:1.04;letter-spacing:-.085em;fo
   .shell{width:calc(100% - 42px)}
   .mast{height:64px;gap:12px}
   .mast nav{display:none}
-  .brand{font-size:1rem}
-  .brand img{width:34px;height:34px;margin-right:5px}
+  .brand{gap:5px}
+  .brand img{height:25px}
+  .brand span{font-size:.94rem}
   .nav-link{font-size:.875rem}
   .hero-shell{min-height:0}
   .hero-image{object-position:61% 50%}
